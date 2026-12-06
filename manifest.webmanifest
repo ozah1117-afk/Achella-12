@@ -1,0 +1,14 @@
+{
+  "name": "Achella Lite",
+  "short_name": "Achella",
+  "description": "A simple mobile music promo helper",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07100d",
+  "theme_color": "#07100d",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
